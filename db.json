@@ -1,0 +1,53 @@
+{
+  "employees": [
+    {
+      "name": "nidhi",
+      "email": "nidhi@gmail.com",
+      "role": "tester",
+      "department": "It",
+      "id": "ND_5HyeYUDg"
+    },
+    {
+      "name": "hansi",
+      "email": "hansibansal09@gmail.com",
+      "role": "dev",
+      "department": "it",
+      "id": "fjDo2KQgECY"
+    },
+    {
+      "name": "gfg",
+      "email": "hhh",
+      "role": "ss",
+      "department": "s",
+      "id": "5vyXNjth1u0"
+    },
+    {
+      "name": null,
+      "email": null,
+      "role": null,
+      "department": null,
+      "id": "kYMpw_SlVL8"
+    }
+  ],
+  "Leaves": [
+    {
+      "id": "1",
+      "employee": "Hansi Bansal",
+      "reason": "medical",
+      "status": "approve"
+    },
+    {
+      "id": "2",
+      "employee": "rachi",
+      "reason": "medical",
+      "status": "pending"
+    },
+    {
+      "id": "3",
+      "employee": "madhuri",
+      "reason": "medical",
+      "status": "rejected"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
